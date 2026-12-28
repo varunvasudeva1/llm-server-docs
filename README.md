@@ -655,7 +655,7 @@ We want our API endpoint to be reachable by the rest of the LAN. For Ollama, thi
 
 🌟 [**GitHub**](https://github.com/ggml-org/llama.cpp)  
 📖 [**Documentation**](https://github.com/ggml-org/llama.cpp/tree/master/docs)  
-🔧 [**Engine Arguments**](https://github.com/ggml-org/llama.cpp/tree/master/examples/server)
+🔧 [**Engine Arguments**](https://github.com/ggml-org/llama.cpp/tree/master/tools/server)
 
 > [!TIP]
 > This is my recommended inference engine. My biggest reasons are
